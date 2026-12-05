@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Paper & Pine shopping cart.">
+  <title>Your cart — Paper &amp; Pine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>Free shipping on orders over $35</p>
+      <p class="topbar-mid">Hand-picked by real booksellers in Portland, OR</p>
+      <p><a href="index.html#contact">Visit the shop</a></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Paper and Pine home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
+            <path d="M12 6.5v13"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Paper &amp; Pine</strong>
+          <small>Independent bookstore</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <form class="header-search" action="shop.html" method="get" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input type="search" name="q" placeholder="Search books…" aria-label="Search books">
+      </form>
+
+      <div class="header-actions">
+        <a href="cart.html" class="cart-link" aria-label="View shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="brand-cart-label">Cart</span>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Cart</span>
+        </nav>
+        <p class="eyebrow"><span class="eyebrow-line"></span>Your bag</p>
+        <h1>Your cart</h1>
+        <p class="lead">A few good books, ready when you are. Free shipping unlocks at $35.</p>
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <div class="container">
+        <div class="cart-layout" id="cartFilled" hidden>
+          <div class="cart-panel" id="cartItems">
+            <!-- Cart rows are added by script.js -->
+          </div>
+
+          <aside class="cart-summary" aria-label="Order summary">
+            <h2>Order summary</h2>
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <span id="subtotalValue">$0.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping</span>
+              <span id="shippingValue">Free</span>
+            </div>
+            <div class="shipping-meter">
+              <p id="shippingNote">You’re <strong>$35.00</strong> away from free shipping.</p>
+              <div class="meter"><span id="shippingBar"></span></div>
+            </div>
+            <div class="summary-total">
+              <span>Total</span>
+              <span id="totalValue">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout" type="button" id="checkoutBtn">Checkout</button>
+            <p class="summary-note">Secure checkout · 30-day returns</p>
+            <a class="continue-link" href="shop.html">← Continue shopping</a>
+          </aside>
+        </div>
+
+        <div class="cart-empty" id="cartEmpty" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+            <path d="M9 13h6"/>
+          </svg>
+          <h2>Your cart is empty</h2>
+          <p>Every great reading streak starts with one book. Let’s find yours.</p>
+          <a class="btn btn-primary" href="shop.html">Browse the bookshop</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="Paper and Pine home">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
+              <path d="M12 6.5v13"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>Paper &amp; Pine</strong>
+            <small>Independent bookstore</small>
+          </span>
+        </a>
+        <p>A small independent bookshop in Portland, Oregon. Hand-picked stories, thoughtful non-fiction, and a very good cat.</p>
+        <div class="socials">
+          <a href="#" aria-label="Paper and Pine on Instagram">IG</a>
+          <a href="#" aria-label="Paper and Pine on Facebook">FB</a>
+          <a href="#" aria-label="Paper and Pine on X">X</a>
+          <a href="#" aria-label="Paper and Pine on TikTok">TT</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Shop</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#bestsellers">Bestsellers</a></li>
+          <li><a href="index.html#new-arrivals">New arrivals</a></li>
+          <li><a href="shop.html?category=Fiction">Fiction</a></li>
+          <li><a href="shop.html?category=Fantasy">Fantasy</a></li>
+          <li><a href="shop.html">Gift cards</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Help</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#contact">Shipping &amp; returns</a></li>
+          <li><a href="index.html#about">Reading club</a></li>
+          <li><a href="index.html#contact">FAQ</a></li>
+          <li><a href="cart.html">Your cart</a></li>
+          <li><a href="mailto:hello@paperandpine.com">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Visit</h3>
+        <p>12 Willow Lane<br>Portland, OR 97205</p>
+        <p>Mon–Sat, 9am–7pm<br>Sun, 10am–5pm</p>
+        <p><a href="mailto:hello@paperandpine.com">hello@paperandpine.com</a></p>
+        <p><a href="tel:+15035550142">+1 (503) 555-0142</a></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Paper &amp; Pine. Made with love and strong tea.</p>
+      <p><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Accessibility</a></p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Paper & Pine collection — fiction, fantasy, science fiction, self-help, business and history, hand-picked by booksellers.">
+  <title>Shop — Paper &amp; Pine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <p>Free shipping on orders over $35</p>
+      <p class="topbar-mid">Hand-picked by real booksellers in Portland, OR</p>
+      <p><a href="index.html#contact">Visit the shop</a></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Paper and Pine home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
+            <path d="M12 6.5v13"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <strong>Paper &amp; Pine</strong>
+          <small>Independent bookstore</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="is-active">Shop</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <form class="header-search" action="shop.html" method="get" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input type="search" name="q" placeholder="Search books…" aria-label="Search books">
+      </form>
+
+      <div class="header-actions">
+        <a href="cart.html" class="cart-link" aria-label="View shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l-1 12H7L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="brand-cart-label">Cart</span>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Shop</span>
+        </nav>
+        <div class="page-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>The collection</p>
+            <h1>Browse the bookshop</h1>
+            <p class="lead">Twelve books we can’t stop recommending. Filter by category, search for a title, or sort to your heart’s content.</p>
+          </div>
+          <p class="result-count" id="resultCount">12 books</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-section">
+      <div class="container shop-layout">
+        <aside class="filters" aria-label="Filter books">
+          <div class="filter-block">
+            <h2>Categories</h2>
+            <div id="categoryFilters">
+              <button class="filter-btn is-active" type="button" data-category="all">All books <span>12</span></button>
+              <button class="filter-btn" type="button" data-category="Fiction">Fiction <span>4</span></button>
+              <button class="filter-btn" type="button" data-category="Fantasy">Fantasy <span>2</span></button>
+              <button class="filter-btn" type="button" data-category="Sci-Fi">Sci-Fi <span>2</span></button>
+              <button class="filter-btn" type="button" data-category="Self-Help">Self-Help <span>2</span></button>
+              <button class="filter-btn" type="button" data-category="Business">Business <span>1</span></button>
+              <button class="filter-btn" type="button" data-category="History">History <span>1</span></button>
+            </div>
+          </div>
+          <div class="filter-block filter-tip">
+            <p>“A reader lives a thousand lives before he dies.”</p>
+            <span>— George R.R. Martin</span>
+          </div>
+        </aside>
+
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <div class="shop-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="m20 20-3.5-3.5"/>
+              </svg>
+              <label class="sr-only" for="shopSearch">Search books</label>
+              <input type="search" id="shopSearch" placeholder="Search title or author…">
+            </div>
+            <label class="sort-wrap">
+              Sort by
+              <select id="sortSelect">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="title">Title A–Z</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="book-grid book-grid--shop" id="bookGrid">
+            <article class="book-card" data-category="Fiction" data-title="The Midnight Library" data-author="Matt Haig" data-price="14.99" data-order="1">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Bestseller</span>
+                <div class="cover cover--midnight">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">The Midnight<br>Library</span>
+                  <span class="cover-author">Matt Haig</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fiction</p>
+                <h3 class="book-title"><a href="shop.html?q=The+Midnight+Library">The Midnight Library</a></h3>
+                <p class="book-author">Matt Haig</p>
+                <div class="book-meta"><span class="rating">★ 4.8</span><span>·</span><span>2,140 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$14.99</span>
+                  <button class="btn-add" type="button" data-add-to-cart="1" aria-label="Add The Midnight Library to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Self-Help" data-title="Atomic Habits" data-author="James Clear" data-price="18.50" data-order="2">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Bestseller</span>
+                <div class="cover cover--habit">
+                  <span class="cover-kicker">Tiny changes</span>
+                  <span class="cover-title">Atomic<br>Habits</span>
+                  <span class="cover-author">James Clear</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Self-Help</p>
+                <h3 class="book-title"><a href="shop.html?q=Atomic+Habits">Atomic Habits</a></h3>
+                <p class="book-author">James Clear</p>
+                <div class="book-meta"><span class="rating">★ 4.9</span><span>·</span><span>3,820 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$18.50</span>
+                  <button class="btn-add" type="button" data-add-to-cart="2" aria-label="Add Atomic Habits to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Fiction" data-title="Where the Crawdads Sing" data-author="Delia Owens" data-price="12.99" data-order="3">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Staff pick</span>
+                <div class="cover cover--marsh">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">Where the<br>Crawdads Sing</span>
+                  <span class="cover-author">Delia Owens</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fiction</p>
+                <h3 class="book-title"><a href="shop.html?q=Where+the+Crawdads+Sing">Where the Crawdads Sing</a></h3>
+                <p class="book-author">Delia Owens</p>
+                <div class="book-meta"><span class="rating">★ 4.7</span><span>·</span><span>1,905 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$12.99</span>
+                  <button class="btn-add" type="button" data-add-to-cart="3" aria-label="Add Where the Crawdads Sing to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Fantasy" data-title="The Song of Achilles" data-author="Madeline Miller" data-price="15.00" data-order="4">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Award winner</span>
+                <div class="cover cover--achilles">
+                  <span class="cover-kicker">A novel of Troy</span>
+                  <span class="cover-title">The Song<br>of Achilles</span>
+                  <span class="cover-author">Madeline Miller</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fantasy</p>
+                <h3 class="book-title"><a href="shop.html?q=The+Song+of+Achilles">The Song of Achilles</a></h3>
+                <p class="book-author">Madeline Miller</p>
+                <div class="book-meta"><span class="rating">★ 4.8</span><span>·</span><span>1,472 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$15.00</span>
+                  <button class="btn-add" type="button" data-add-to-cart="4" aria-label="Add The Song of Achilles to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="History" data-title="Sapiens" data-author="Yuval Noah Harari" data-price="19.99" data-order="5">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Bestseller</span>
+                <div class="cover cover--sapiens">
+                  <span class="cover-kicker">A brief history</span>
+                  <span class="cover-title">Sapiens</span>
+                  <span class="cover-author">Yuval Noah Harari</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">History</p>
+                <h3 class="book-title"><a href="shop.html?q=Sapiens">Sapiens</a></h3>
+                <p class="book-author">Yuval Noah Harari</p>
+                <div class="book-meta"><span class="rating">★ 4.6</span><span>·</span><span>2,680 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$19.99</span>
+                  <button class="btn-add" type="button" data-add-to-cart="5" aria-label="Add Sapiens to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Business" data-title="The Psychology of Money" data-author="Morgan Housel" data-price="16.00" data-order="6">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Staff pick</span>
+                <div class="cover cover--money">
+                  <span class="cover-kicker">Timeless lessons</span>
+                  <span class="cover-title">The Psychology of Money</span>
+                  <span class="cover-author">Morgan Housel</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Business</p>
+                <h3 class="book-title"><a href="shop.html?q=The+Psychology+of+Money">The Psychology of Money</a></h3>
+                <p class="book-author">Morgan Housel</p>
+                <div class="book-meta"><span class="rating">★ 4.7</span><span>·</span><span>1,215 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$16.00</span>
+                  <button class="btn-add" type="button" data-add-to-cart="6" aria-label="Add The Psychology of Money to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Sci-Fi" data-title="Klara and the Sun" data-author="Kazuo Ishiguro" data-price="13.50" data-order="7">
+              <div class="book-cover-wrap">
+                <span class="book-badge">New</span>
+                <div class="cover cover--klara">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">Klara and<br>the Sun</span>
+                  <span class="cover-author">Kazuo Ishiguro</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Sci-Fi</p>
+                <h3 class="book-title"><a href="shop.html?q=Klara+and+the+Sun">Klara and the Sun</a></h3>
+                <p class="book-author">Kazuo Ishiguro</p>
+                <div class="book-meta"><span class="rating">★ 4.4</span><span>·</span><span>860 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$13.50</span>
+                  <button class="btn-add" type="button" data-add-to-cart="7" aria-label="Add Klara and the Sun to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Fantasy" data-title="The House in the Cerulean Sea" data-author="TJ Klune" data-price="14.25" data-order="8">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Staff pick</span>
+                <div class="cover cover--cerulean">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">The House in the<br>Cerulean Sea</span>
+                  <span class="cover-author">TJ Klune</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fantasy</p>
+                <h3 class="book-title"><a href="shop.html?q=The+House+in+the+Cerulean+Sea">The House in the Cerulean Sea</a></h3>
+                <p class="book-author">TJ Klune</p>
+                <div class="book-meta"><span class="rating">★ 4.9</span><span>·</span><span>2,305 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$14.25</span>
+                  <button class="btn-add" type="button" data-add-to-cart="8" aria-label="Add The House in the Cerulean Sea to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Fiction" data-title="Lessons in Chemistry" data-author="Bonnie Garmus" data-price="17.00" data-order="9">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Just in</span>
+                <div class="cover cover--chemistry">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">Lessons in<br>Chemistry</span>
+                  <span class="cover-author">Bonnie Garmus</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fiction</p>
+                <h3 class="book-title"><a href="shop.html?q=Lessons+in+Chemistry">Lessons in Chemistry</a></h3>
+                <p class="book-author">Bonnie Garmus</p>
+                <div class="book-meta"><span class="rating">★ 4.8</span><span>·</span><span>940 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$17.00</span>
+                  <button class="btn-add" type="button" data-add-to-cart="9" aria-label="Add Lessons in Chemistry to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Self-Help" data-title="Deep Work" data-author="Cal Newport" data-price="18.00" data-order="10">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Just in</span>
+                <div class="cover cover--deepwork">
+                  <span class="cover-kicker">Rules for focus</span>
+                  <span class="cover-title">Deep<br>Work</span>
+                  <span class="cover-author">Cal Newport</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Self-Help</p>
+                <h3 class="book-title"><a href="shop.html?q=Deep+Work">Deep Work</a></h3>
+                <p class="book-author">Cal Newport</p>
+                <div class="book-meta"><span class="rating">★ 4.6</span><span>·</span><span>1,180 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$18.00</span>
+                  <button class="btn-add" type="button" data-add-to-cart="10" aria-label="Add Deep Work to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Fiction" data-title="The Seven Husbands of Evelyn Hugo" data-author="Taylor Jenkins Reid" data-price="13.99" data-order="11">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Just in</span>
+                <div class="cover cover--evelyn">
+                  <span class="cover-kicker">A novel</span>
+                  <span class="cover-title">The Seven Husbands<br>of Evelyn Hugo</span>
+                  <span class="cover-author">Taylor Jenkins Reid</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Fiction</p>
+                <h3 class="book-title"><a href="shop.html?q=The+Seven+Husbands+of+Evelyn+Hugo">The Seven Husbands of Evelyn Hugo</a></h3>
+                <p class="book-author">Taylor Jenkins Reid</p>
+                <div class="book-meta"><span class="rating">★ 4.9</span><span>·</span><span>2,760 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$13.99</span>
+                  <button class="btn-add" type="button" data-add-to-cart="11" aria-label="Add The Seven Husbands of Evelyn Hugo to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="book-card" data-category="Sci-Fi" data-title="Dune" data-author="Frank Herbert" data-price="11.99" data-order="12">
+              <div class="book-cover-wrap">
+                <span class="book-badge">Just in</span>
+                <div class="cover cover--dune">
+                  <span class="cover-kicker">Book one</span>
+                  <span class="cover-title">Dune</span>
+                  <span class="cover-author">Frank Herbert</span>
+                </div>
+              </div>
+              <div class="book-info">
+                <p class="book-cat">Sci-Fi</p>
+                <h3 class="book-title"><a href="shop.html?q=Dune">Dune</a></h3>
+                <p class="book-author">Frank Herbert</p>
+                <div class="book-meta"><span class="rating">★ 4.7</span><span>·</span><span>3,410 reviews</span></div>
+                <div class="book-foot">
+                  <span class="price">$11.99</span>
+                  <button class="btn-add" type="button" data-add-to-cart="12" aria-label="Add Dune to cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    <span class="book-add-label">Add</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5M8.5 11h5"/>
+            </svg>
+            <h2>No books found</h2>
+            <p>Try a different search, or browse another category.</p>
+            <button class="btn btn-ghost" type="button" id="clearFilters">Clear filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html" aria-label="Paper and Pine home">
+          <span class="logo-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
+              <path d="M12 6.5v13"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>Paper &amp; Pine</strong>
+            <small>Independent bookstore</small>
+          </span>
+        </a>
+        <p>A small independent bookshop in Portland, Oregon. Hand-picked stories, thoughtful non-fiction, and a very good cat.</p>
+        <div class="socials">
+          <a href="#" aria-label="Paper and Pine on Instagram">IG</a>
+          <a href="#" aria-label="Paper and Pine on Facebook">FB</a>
+          <a href="#" aria-label="Paper and Pine on X">X</a>
+          <a href="#" aria-label="Paper and Pine on TikTok">TT</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Shop</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#bestsellers">Bestsellers</a></li>
+          <li><a href="index.html#new-arrivals">New arrivals</a></li>
+          <li><a href="shop.html?category=Fiction">Fiction</a></li>
+          <li><a href="shop.html?category=Fantasy">Fantasy</a></li>
+          <li><a href="shop.html">Gift cards</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Help</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#contact">Shipping &amp; returns</a></li>
+          <li><a href="index.html#about">Reading club</a></li>
+          <li><a href="index.html#contact">FAQ</a></li>
+          <li><a href="cart.html">Your cart</a></li>
+          <li><a href="mailto:hello@paperandpine.com">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Visit</h3>
+        <p>12 Willow Lane<br>Portland, OR 97205</p>
+        <p>Mon–Sat, 9am–7pm<br>Sun, 10am–5pm</p>
+        <p><a href="mailto:hello@paperandpine.com">hello@paperandpine.com</a></p>
+        <p><a href="tel:+15035550142">+1 (503) 555-0142</a></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Paper &amp; Pine. Made with love and strong tea.</p>
+      <p><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Accessibility</a></p>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
