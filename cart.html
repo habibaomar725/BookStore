@@ -1,199 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Your Paper & Pine shopping cart.">
-  <title>Your cart — Paper &amp; Pine</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review the books in your Book Fair cart and borrowed shelf.">
+    <title>My Shelf — Book Fair</title>
+    <link rel="stylesheet" href="CSS/site.css">
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page="cart">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="topbar">
-    <div class="container topbar-inner">
-      <p>Free shipping on orders over $35</p>
-      <p class="topbar-mid">Hand-picked by real booksellers in Portland, OR</p>
-      <p><a href="index.html#contact">Visit the shop</a></p>
-    </div>
-  </div>
+    <header class="site-header">
+        <div class="nav-shell">
+            <a class="brand" href="index.html" aria-label="Book Fair home">
+                <span class="brand-mark" aria-hidden="true">BF</span>
+                <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
+            </a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html" aria-label="Paper and Pine home">
-        <span class="logo-mark">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
-            <path d="M12 6.5v13"/>
-          </svg>
-        </span>
-        <span class="logo-text">
-          <strong>Paper &amp; Pine</strong>
-          <small>Independent bookstore</small>
-        </span>
-      </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span aria-hidden="true">☰</span> Menu
+            </button>
 
-      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="shop.html">Shop</a>
-        <a href="index.html#categories">Categories</a>
-        <a href="index.html#about">About</a>
-        <a href="index.html#contact">Contact</a>
-      </nav>
-
-      <form class="header-search" action="shop.html" method="get" role="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="7"/>
-          <path d="m20 20-3.5-3.5"/>
-        </svg>
-        <input type="search" name="q" placeholder="Search books…" aria-label="Search books">
-      </form>
-
-      <div class="header-actions">
-        <a href="cart.html" class="cart-link" aria-label="View shopping cart">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 8h12l-1 12H7L6 8Z"/>
-            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
-          </svg>
-          <span class="brand-cart-label">Cart</span>
-          <span class="cart-count is-empty" data-cart-count>0</span>
-        </a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu">
-          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16"/>
-          </svg>
-          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <path d="m6 6 12 12M18 6 6 18"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span>/</span>
-          <span>Cart</span>
-        </nav>
-        <p class="eyebrow"><span class="eyebrow-line"></span>Your bag</p>
-        <h1>Your cart</h1>
-        <p class="lead">A few good books, ready when you are. Free shipping unlocks at $35.</p>
-      </div>
-    </section>
-
-    <section class="cart-section">
-      <div class="container">
-        <div class="cart-layout" id="cartFilled" hidden>
-          <div class="cart-panel" id="cartItems">
-            <!-- Cart rows are added by script.js -->
-          </div>
-
-          <aside class="cart-summary" aria-label="Order summary">
-            <h2>Order summary</h2>
-            <div class="summary-row">
-              <span>Subtotal</span>
-              <span id="subtotalValue">$0.00</span>
-            </div>
-            <div class="summary-row">
-              <span>Shipping</span>
-              <span id="shippingValue">Free</span>
-            </div>
-            <div class="shipping-meter">
-              <p id="shippingNote">You’re <strong>$35.00</strong> away from free shipping.</p>
-              <div class="meter"><span id="shippingBar"></span></div>
-            </div>
-            <div class="summary-total">
-              <span>Total</span>
-              <span id="totalValue">$0.00</span>
-            </div>
-            <button class="btn btn-primary btn-checkout" type="button" id="checkoutBtn">Checkout</button>
-            <p class="summary-note">Secure checkout · 30-day returns</p>
-            <a class="continue-link" href="shop.html">← Continue shopping</a>
-          </aside>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="index.html" data-nav="home">Home</a>
+                <a href="books.html" data-nav="books">Books</a>
+                <a href="summaries.html" data-nav="summaries">Summaries</a>
+                <a href="orders.html" data-nav="orders">Orders</a>
+                <a href="management.html" data-nav="management">Manage</a>
+                <a href="cart.html" class="nav-shelf" data-nav="cart" aria-current="page">
+                    My Shelf
+                    <span class="count-pill" data-shelf-count>0</span>
+                </a>
+            </nav>
         </div>
+    </header>
 
-        <div class="cart-empty" id="cartEmpty" hidden>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 8h12l-1 12H7L6 8Z"/>
-            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
-            <path d="M9 13h6"/>
-          </svg>
-          <h2>Your cart is empty</h2>
-          <p>Every great reading streak starts with one book. Let’s find yours.</p>
-          <a class="btn btn-primary" href="shop.html">Browse the bookshop</a>
+    <main id="main">
+        <div class="shell">
+            <header class="page-intro cart-intro">
+                <p class="eyebrow">Your reading stack</p>
+                <h1>Everything you're <em>taking home.</em></h1>
+                <p>
+                    Books you buy stay in your cart. Borrowed titles live here too,
+                    with a fourteen-day loan period from the day you borrow them.
+                </p>
+            </header>
+
+            <div class="cart-layout">
+                <div>
+                    <section aria-labelledby="cart-items-title">
+                        <div class="cart-panel-head">
+                            <h2 id="cart-items-title">Cart</h2>
+                            <button class="clear-all" id="clear-cart" type="button">Clear cart</button>
+                        </div>
+
+                        <div class="cart-items" id="cart-items"></div>
+
+                        <div class="cart-empty" id="cart-empty" hidden>
+                            <strong>Your cart is still waiting for a first book.</strong>
+                            <p>Browse the collection and add something that catches your eye.</p>
+                            <a class="btn btn-gold btn-sm" href="books.html">Browse books</a>
+                        </div>
+                    </section>
+
+                    <section class="borrow-section" aria-labelledby="borrow-title">
+                        <div class="cart-panel-head">
+                            <h2 id="borrow-title">Borrowed shelf</h2>
+                            <span class="catalog-count">14-day loans</span>
+                        </div>
+
+                        <div class="borrow-list" id="borrow-list"></div>
+
+                        <div class="cart-empty" id="borrow-empty" hidden>
+                            <strong>No borrowed books yet.</strong>
+                            <p>Use the Borrow button on any book to keep it on your shelf for two weeks.</p>
+                            <a class="btn btn-outline btn-sm" href="books.html">Find a book to borrow</a>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="order-card" aria-labelledby="order-title">
+                    <h2 id="order-title">Order summary</h2>
+                    <p class="order-sub">Shipping is calculated at checkout.</p>
+
+                    <div class="order-row">
+                        <span>Subtotal</span>
+                        <strong id="order-subtotal">$0.00</strong>
+                    </div>
+                    <div class="order-row">
+                        <span>Shipping</span>
+                        <strong id="order-shipping">$0.00</strong>
+                    </div>
+
+                    <div class="shipping-meter">
+                        <p id="shipping-note">Add $35.00 more for free shipping.</p>
+                        <div class="meter-track" aria-hidden="true">
+                            <div class="meter-fill" id="shipping-meter-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="order-total">
+                        <span>Total</span>
+                        <strong id="order-total">$0.00</strong>
+                    </div>
+
+                    <button class="btn btn-gold btn-block" id="checkout-btn" type="button" disabled>
+                        Place order
+                    </button>
+                    <p class="checkout-note">
+                        No payment is taken. Your order is saved in this browser and appears on the
+                        <a href="orders.html">My Orders</a> page.
+                    </p>
+                </aside>
+            </div>
         </div>
-      </div>
-    </section>
-  </main>
+    </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a class="logo" href="index.html" aria-label="Paper and Pine home">
-          <span class="logo-mark">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 6.5C10.5 5.3 8.6 4.8 6.5 4.9c-.9 0-1.7.1-2.5.3v13c.8-.2 1.6-.3 2.5-.3 2.1-.1 4 .4 5.5 1.6 1.5-1.2 3.4-1.7 5.5-1.6.9 0 1.7.1 2.5.3v-13c-.8-.2-1.6-.3-2.5-.3-2.1-.1-4 .4-5.5 1.6Z"/>
-              <path d="M12 6.5v13"/>
-            </svg>
-          </span>
-          <span class="logo-text">
-            <strong>Paper &amp; Pine</strong>
-            <small>Independent bookstore</small>
-          </span>
-        </a>
-        <p>A small independent bookshop in Portland, Oregon. Hand-picked stories, thoughtful non-fiction, and a very good cat.</p>
-        <div class="socials">
-          <a href="#" aria-label="Paper and Pine on Instagram">IG</a>
-          <a href="#" aria-label="Paper and Pine on Facebook">FB</a>
-          <a href="#" aria-label="Paper and Pine on X">X</a>
-          <a href="#" aria-label="Paper and Pine on TikTok">TT</a>
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">BF</span>
+                        <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
+                    </a>
+                    <p>
+                        An editorial bookshop built for readers who like to wander between genres.
+                        Buy a copy, borrow a title, or start with a summary.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <a href="books.html">All books</a>
+                    <a href="summaries.html">Book summaries</a>
+                    <a href="cart.html">My shelf</a>
+                    <a href="orders.html">My orders</a>
+                    <a href="management.html">Manage books</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular shelves</h3>
+                    <a href="books.html?genre=fantasy">Fantasy</a>
+                    <a href="books.html?genre=romance">Romance</a>
+                    <a href="books.html?genre=crime">Crime</a>
+                    <a href="books.html?genre=selfImprovement">Self Improvement</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span data-year>2026</span> Book Fair — Reading the world, one shelf at a time.</p>
+                <p>Built with HTML, CSS, and vanilla JavaScript.</p>
+            </div>
         </div>
-      </div>
+    </footer>
 
-      <div>
-        <h3>Shop</h3>
-        <ul class="footer-links">
-          <li><a href="index.html#bestsellers">Bestsellers</a></li>
-          <li><a href="index.html#new-arrivals">New arrivals</a></li>
-          <li><a href="shop.html?category=Fiction">Fiction</a></li>
-          <li><a href="shop.html?category=Fantasy">Fantasy</a></li>
-          <li><a href="shop.html">Gift cards</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h3>Help</h3>
-        <ul class="footer-links">
-          <li><a href="index.html#contact">Shipping &amp; returns</a></li>
-          <li><a href="index.html#about">Reading club</a></li>
-          <li><a href="index.html#contact">FAQ</a></li>
-          <li><a href="cart.html">Your cart</a></li>
-          <li><a href="mailto:hello@paperandpine.com">Contact us</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-contact">
-        <h3>Visit</h3>
-        <p>12 Willow Lane<br>Portland, OR 97205</p>
-        <p>Mon–Sat, 9am–7pm<br>Sun, 10am–5pm</p>
-        <p><a href="mailto:hello@paperandpine.com">hello@paperandpine.com</a></p>
-        <p><a href="tel:+15035550142">+1 (503) 555-0142</a></p>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Paper &amp; Pine. Made with love and strong tea.</p>
-      <p><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Accessibility</a></p>
-    </div>
-  </footer>
-
-
-  <script src="script.js"></script>
+    <script src="book-data.js"></script>
+    <script src="site.js"></script>
 </body>
 </html>
