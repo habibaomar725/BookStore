@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantasy</title>
+    <link rel="stylesheet" href="./CSS/layout1.css">
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+    <nav>
+        <span>Book Store</span>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="author.html">Authors</a>
+            <a href="bookCatalog.html" class="active">Books Catalog</a>
+            <a href="shop.html">Shop And Borrow</a>
+            <a href="booksDetails.html">Books Summary</a>
+            <a href="contactUs.html">Contact Us</a>
+            <a href="index.html">sign in</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+    <div class="grid">
+        <div class="book">
+            <div class="cover">
+                <img src="./pics/Fantasy/cruel.png" alt="The Cruel Prince">
+            </div>
+            <div class="price">
+                <p>Price: 15$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('The Cruel Prince')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('The Cruel Prince')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/Powerless.png">
+            </div>
+            <div class="price">
+                <p>Price: 11$</p>
+            </div>
+            <div class="b">
+                <div class="add" data-title="The Cruel Prince" data-price="15">
+                    <button class="play" onclick="add_To_Pur('Powerless')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Powerless')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/fearless.png">
+            </div>
+            <div class="price">
+                <p>Price: 12.6$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Fearless')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Fearless')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/reckless.png">
+            </div>
+            <div class="price">
+                <p>Price: 10$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button onclick="add_To_Pur('Reckless')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button onclick="add_To_Bor('Reckless')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/theNmaeOfTheWind.png">
+            </div>
+            <div class="price">
+                <p>Price: 15.2$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('The Name of the Wind')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('The Name of the Wind')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/onceUponAbroken.png">
+            </div>
+            <div class="price">
+                <p>Price: 13$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Once Upon a Broken Heart')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Once Upon a Broken Heart')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/theBalledOfNeverAfter.png">
+            </div>
+            <div class="price">
+                <p>Price: 17$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('The Ballad of Never After')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('The Ballad of Never After')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/curseOftrueLove.png">
+            </div>
+            <div class="price">
+                <p>Price: 20.03$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Curse of True Love')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Curse of True Love')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/dune.png">
+            </div>
+            <div class="price">
+                <p>Price: 20.03$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Dune')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Dune')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/HarryPotter.png">
+            </div>
+            <div class="price">
+                <p>Price: 20.03$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Harry Potter and the Philosopher\'s Stone')">Add To
+                        Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Harry Potter and the Philosopher\'s Stone')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/fourthWing.png">
+            </div>
+            <div class="price">
+                <p>Price: 18.5$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Fourth Wing')">Add To
+                        Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Fourth Wing')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/ironFlame.png">
+            </div>
+            <div class="price">
+                <p>Price: 17$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('The Iron Flame')">Add To Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('The Iron Flame')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/onyxStorm.png">
+            </div>
+            <div class="price">
+                <p>Price: 18.5$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Onyx Storm')">Add To
+                        Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Onyx Storm')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/threshingDay.png">
+            </div>
+            <div class="price">
+                <p>Price: 18.5$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Threshing Day')">Add To
+                        Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Threshing Day')">Borrow</button>
+                </div>
+            </div>
+        </div>
+        <div class="book">
+            <div class="cover">
+                <img src="pics/Fantasy/caraval.png">
+            </div>
+            <div class="price">
+                <p>Price: 18.5$</p>
+            </div>
+            <div class="b">
+                <div class="add">
+                    <button class="play" onclick="add_To_Pur('Caraval')">Add To
+                        Cart</button>
+                </div>
+                <div class="Borrow">
+                    <button class="play" onclick="add_To_Bor('Caraval')">Borrow</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 BooK Fair – Reading world in your hands</p>
+    </footer>
+    <script src="shop3.js"></script>
+</body>
+</html>

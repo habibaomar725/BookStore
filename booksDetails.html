@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books details</title>
+    <link rel="stylesheet" href="./CSS/layout.css">
+    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="./CSS/summary.css">
+</head>
+<body>
+    <nav>
+        <span>Book Store</span>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="author.html">Authors</a>
+            <a href="bookCatalog.html">Books Catalog</a>
+            <a href="shop.html">Shop And Borrow</a>
+            <a href="booksDetails.html" class="active">Books Summary</a>
+            <a href="contactUs.html">Contact Us</a>
+            <a href="index.html">sign in</a>
+            <a href="profile.html">Profile</a>
+        </div>
+    </nav>
+    <h1>Books Summary</h1>
+    <input type="text" class="search-text" name="search" id="search" placeholder="search for a Book">
+    <div class="buttons">
+        <button onclick="searchBooks()">
+            Search
+        </button>
+    </div>    
+
+    <h1>Book categories </h1>
+    
+    <table>
+    
+        <tr>
+            <th>Classification</th>
+            <th>The number of books </th>
+        </tr>
+    
+        <tr>
+            <td>Fantasy</td>
+            <td>15</td>
+        </tr>
+    
+        <tr>
+            <td>Romance</td>
+            <td>15</td>
+        </tr>
+    
+        <tr>
+            <td>Self improvement </td>
+            <td>15</td>
+        </tr>
+    
+        <tr>
+            <td>Crime</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>Philosophy </td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>History </td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td class="tdborder">Programming </td>
+            <td class="tdborder">15</td>
+        </tr>
+    
+    </table>
+    
+    <h1>Books summary</h1>
+    <div class="book">
+        <img src="pics/Fantasy/cruel.png">
+    <div class="summary">
+        <h2>The Cruel Prince</h2>
+    
+        <p> The Cruel Prince (by Holly Black):
+            A dark, political fantasy following Jude, a human girl living in the treacherous world of Faerie. To find
+            her place among the immortal and disdainful folk, she must outsmart the wicked Prince Cardan and navigate a
+            web of betrayal and power struggles.
+    
+        </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Fantasy/fourthWing.png">
+        <div class="summary">
+            <h2>The Fourth Wing</h2>
+    
+            <p> Fourth Wing (by Rebecca Yarros):
+                It is the first book in the Empyrean series,[1] following the journey of Violet Sorrengail, who is forced by her mother,
+                General Sorrengail, to join the Basgiath War College and become a dragon rider in the kingdom of Navarre. Even though
+                she has been trained her entire life to enter the Scribe Quadrant, Violet must endure deadly quests and competitions
+                that push her to her limits while trying to avoid being killed by one of the most powerful riders in the quadrant, Xaden
+                Riorson.
+              </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Fantasy/Powerless.png">
+        <div class="summary">
+            <h2>Powerless</h2>
+            <p> Powerless (by Lauren Roberts): In the Kingdom of Ilya, society is divided between powerful Elites and powerless Ordinaries, who are hunted or banished
+            because they are believed to weaken Elite abilities. Paedyn Gray, an 18-year-old Ordinary, is chosen to compete in the
+            deadly annual Purging Trials after saving Prince Kai Azer—a power-copying Wielder—and earning the title "the Silver
+            Savior." To survive the lethal competition, Paedyn must hide her lack of abilities and pass as an Elite Psychic.
+           </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Fantasy/caraval.png">
+        <div class="summary">
+            <h2>Caraval</h2>
+    
+            <p> Caraval (by Stephanie Garber):
+                two sisters, Scarlett and Donatella (Tella) Dragna, who escape their cruel father to enter an interactive,
+                illusion-filled game run by the mysterious Master Legend.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Fantasy/ironFlame.png">
+        <div class="summary">
+            <h2>Iron Flame</h2>
+    
+            <p> Iron Flame (by Rebecca Yarros):
+                is the second book in Rebecca Yarros’s romantic fantasy series The Empyrean, following Violet Sorrengail as she survives
+                her second year at Basgiath War College while uncovering dangerous secrets about Navarre’s history and the venin threat
+              </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Romance/theSevenYearSlip.png">
+      <div class="summary">
+        <h2>The Seven Year Slip</h2>
+    
+        <p> The Seven Year Slip (by Ashley Poston):
+            A magical romance centered on an apartment that exists seven years in the past. When Clementine meets a
+            charming chef living in her apartment's past, she must navigate a long-distance relationship across time,
+            exploring themes of grief, timing, and finding oneself.
+    
+        </p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/Romance/theSpanishLoveDeception.png">
+        <div class="summary">
+            <h2>The Spanish Love Deception</h2>
+    
+            <p> The Spanish Love Deception (by Elena Armas):
+                Catalina "Lina" Martín, a Spanish engineer in New York who hires her annoying colleague Aaron Blackford to act as her
+                fake boyfriend at her sister's wedding in Spain.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Romance/theHatingGame.png">
+        <div class="summary">
+            <h2>The Hating Game</h2>
+    
+            <p> The Hating Game (by Sally Thorne):
+                follows rival executive assistants Lucy Hutton and Joshua Templeman as their intense office feud at a merged
+                publishing house turns into unexpected romance while they compete for a high-stakes promotion
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Romance/andNowBackToYOU.png">
+        <div class="summary">
+            <h2>And Now, Back to You</h2>
+    
+            <p> And Now, Back to You (by B.K. Borison):
+                It centers on rival Baltimore meteorologists Jackson Clark and Delilah Stewart, who are forced to team up to cover a
+                major winter storm and end up snowed in together.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/selfImprovement/midnight.png">
+    <div class="summary">
+        <h2>The Midnight Library </h2>
+    
+        <p>The Midnight Library (by Matt Haig):
+            A philosophical novel about Nora, who finds herself in a library between life and death. Each book allows
+            her to try a version of her life she could have lived, ultimately teaching a powerful lesson about
+            overcoming regret and finding value in one’s current existence</p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/selfImprovement/buyYourselfTheDamnFlowers.png">
+        <div class="summary">
+            <h2>Buy Yourself the Damn Flowers</h2>
+    
+            <p>Buy yourself the damn flowers (by Tam Kaur):
+                is a practical self-love and personal growth guide that teaches you how to stop waiting for external validation and
+                start putting yourself first. Drawing on her own experiences with heartbreak, bad relationships, and mental health
+                struggles, Kaur breaks down how to build genuine self-worth and navigate life on your own terms.</p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Crime/theReappearanceOfRachelPrice.png">
+    <div class="summary">
+        <h2>The Reappearance of Rachel Price</h2>
+    
+        <p> The Reappearance of Rachel Price (by Holly Jackson):
+            Years after Rachel Price vanished, she suddenly reappears while her family is filming a documentary about
+            her disappearance. Her daughter, Bel, is skeptical of her mother's story and begins a tense investigation to
+            uncover the truth of where she’s been.
+        </p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/Crime/aGoodGirl'sGuideToMurder.png">
+        <div class="summary">
+            <h2>A Good Girl's Guide to Murder</h2>
+    
+            <p> A Good Girl’s Guide to Murder (by Holly Jackson):
+                 follows 17-year-old Pippa "Pip" Fitz-Amobi as she reinvestigates a
+            five-year-old murder case for her final school project to prove that Sal Singh was wrongly blamed for killing his
+            girlfriend, Andie Bell.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Crime/oneOfUsIsLying.png">
+        <div class="summary">
+            <h2>One of Us Is Lying</h2>
+    
+            <p> One of Us Is Lying (by Karen M. McManus):
+                by Karen M. McManus is a 2017 young-adult mystery about four high school students: Bronwyn, Nate, Addy, and Cooper. Who
+                become murder suspects after their classmate Simon Kelleher dies of a severe allergic reaction during detention.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/Crime/theNaturals.png">
+        <div class="summary">
+            <h2>The Naturals</h2>
+    
+            <p> The Naturals (by Jennifer Lynn Barnes):
+                seventeen-year-old Cassie Hobbes, a gifted profiler recruited into a secret FBI program at Quantico to help solve cold
+                cases alongside other exceptionally talented teens.
+            </p>
+        </div>
+    </div>
+    <div class="book">
+        <img src="pics/History/ancientEgypt.png">
+    <div class="summary">
+        <h2>Ancient Egypt</h2>
+    
+        <p> Ancient Egypt (by Bettany Hughes):
+            Explores over 2,000 years of ancient Egyptian civilization through seven key archaeological sites and artifacts. Drawing
+            on her firsthand visits and research, she examines how Egyptian power, beliefs, engineering, and daily life shaped the
+            Nile and continue to influence the modern world.
+        </p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/History/aHistoryOfAncientRome.png">
+    <div class="summary">
+        <h2>A History of Ancient Rome</h2>
+    
+        <p> A history of Ancient Rome (by Gareth Harney):
+            traces over a millennium of Roman history—from its mythological origins to the fall of the Western Empire—using twelve
+            specific coins as entry points
+        </p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/programming/cleanCode.png">
+    <div class="summary">
+        <h2> Clean Code</h2>
+    
+        <p> Clean Code (by Robert C. Martin):
+            A fundamental guide for software developers that outlines the principles and best practices for writing
+            high-quality code. It emphasizes that code should be written for humans to understand, focusing on clarity,
+            simplicity, and maintainability.
+        </p>
+    </div>
+    </div>
+    <div class="book">
+        <img src="pics/programming/systemsDesign.png">
+        <div class="summary">
+            <h2> Systems design</h2>
+    
+            <p> Systems design:
+                a collection of topical research papers covering how systems are designed, modeled, and applied across engineering and
+                technical domains
+            </p>
+        </div>
+    </div>
+    <footer>
+        <p>© 2026 BooK Fair – Reading world in your hands</p>
+    </footer>
+    <script src="summary.js"></script>
+</body>
+</html>
