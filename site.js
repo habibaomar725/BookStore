@@ -495,7 +495,7 @@
         toast.setAttribute("role", "status");
         toast.innerHTML =
             '<span class="toast-mark" aria-hidden="true">' +
-            (type === "error" ? "!" : "✓") +
+            (type === "error" ? "!" : '<span class="mark-check"></span>') +
             "</span>" +
             '<span class="toast-copy">' +
             "<strong>" + escapeHtml(title) + "</strong>" +
@@ -1335,7 +1335,7 @@
                 if (placedOrder) {
                     successBanner.hidden = false;
                     successBanner.innerHTML =
-                        '<span class="placed-mark" aria-hidden="true">✓</span>' +
+                        '<span class="placed-mark" aria-hidden="true"><span class="mark-check"></span></span>' +
                         "<div>" +
                         "<strong>Order placed. Thank you!</strong>" +
                         "<p>Your order number is <b>" + escapeHtml(placedOrder.number) + "</b>. " +

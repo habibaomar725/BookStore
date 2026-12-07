@@ -2,7 +2,7 @@
 
 An independent bookshop website built with plain HTML, CSS, and vanilla JavaScript. Every page shares the same header, footer, and stylesheet, `CSS/site.css`.
 
-The design uses a calm, light palette: burgundy and deep ink on warm off-white, with soft accents and simple borders.
+The design uses the warm Cozy Corner palette from `preview.html`: cream and paper backgrounds, terracotta for actions, and mustard, sage, and brown accents. Headings use Lora, body text uses Nunito, and cards and buttons have soft rounded corners.
 
 ## Pages
 
@@ -13,7 +13,7 @@ The design uses a calm, light palette: burgundy and deep ink on warm off-white, 
 | `summaries.html` | Searchable summaries of 19 selected titles. |
 | `cart.html` | Shopping cart and borrowed shelf, with quantities, totals, shipping progress, and a 14-day loan view. |
 | `orders.html` | Order history with order numbers, items, totals, status, reorder buttons, and a confirmation banner after checkout. |
-| `management.html` | Books and sales dashboard: revenue and stock stats, recent sales, order fulfillment, and editable prices and stock. |
+| `management.html` | Books and sales dashboard: revenue and stock stats, recent sales, order fulfillment, editable prices and stock, and a catalog snapshot merged from the `Books&sales` admin sheet. |
 | `dashboard.html` | Admin overview merged from `test.zip`: stock alert, headline figures, and recent orders. |
 | `orders-users.html` | Orders, customer accounts, and book ratings merged from `test.zip` into the shared layout. |
 
@@ -21,13 +21,13 @@ The design uses a calm, light palette: burgundy and deep ink on warm off-white, 
 
 Double-click `index.html`, or serve the folder with any local web server.
 
-The site uses plain HTML, CSS, and vanilla JavaScript. There is no build step, no framework, and no external font or library.
+The site uses plain HTML, CSS, and vanilla JavaScript. There is no build step, no framework, and no JavaScript library. Lora and Nunito are loaded from Google Fonts, with system serif and sans-serif fallbacks when offline.
 
 ## How it works
 
 - `book-data.js` holds the book and summary data.
 - `site.js` handles navigation, filtering, sorting, the cart, borrowing, orders, inventory, toasts, and the mobile menu.
-- `CSS/site.css` styles every page with the light burgundy and deep ink theme, including the merged admin pages.
+- `CSS/site.css` styles every page with the warm cream, terracotta, mustard, sage, and brown Cozy Corner theme, including the merged admin pages.
 - The cart and borrowed shelf are saved in `localStorage` under `bookFairCart` and `bookFairBorrowed`.
 - Orders are saved under `bookFairOrders`. Each checkout creates a real order, clears the cart, lowers stock, and opens `orders.html` with the new order number.
 - Price and stock edits are saved under `bookFairInventory`. Every title starts with 10 copies, and the catalog, summaries, and cart respect the managed price and stock.
