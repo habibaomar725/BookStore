@@ -1,0 +1,127 @@
+/* =========================================================
+   Login page — Cozy Corner theme
+   ========================================================= */
+
+.login-shell {
+  padding: clamp(40px, 6vw, 78px) 0 clamp(60px, 8vw, 100px);
+}
+
+.login-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+  padding: clamp(26px, 4vw, 48px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.login-copy .eyebrow {
+  margin-bottom: 12px;
+}
+
+.login-copy h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2.2rem, 4.4vw, 3.4rem);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+.login-copy h1 em {
+  color: var(--terracotta);
+  font-style: italic;
+}
+
+.login-copy > p:not(.eyebrow) {
+  max-width: 46ch;
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.login-copy .hero-points {
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.login-panel {
+  padding: clamp(22px, 3vw, 30px);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--paper-soft);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login-name-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.login-form .field input {
+  background: var(--paper);
+}
+
+.login-form .field input:focus {
+  border-color: var(--terracotta);
+  box-shadow: 0 0 0 3px rgba(181, 86, 58, 0.14);
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.login-note {
+  margin: 0;
+  color: var(--faint);
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+.login-success {
+  padding: 12px 14px;
+  border: 1px solid rgba(138, 154, 107, 0.55);
+  border-left: 4px solid var(--sage);
+  border-radius: 10px;
+  background: #f0f3e9;
+  color: #5f7145;
+  font-size: 0.82rem;
+}
+
+.login-success strong {
+  display: block;
+  color: #4e6038;
+}
+
+@media (max-width: 900px) {
+  .login-card {
+    grid-template-columns: 1fr;
+  }
+
+  .login-copy h1 {
+    font-size: clamp(2.1rem, 8vw, 3rem);
+  }
+}
+
+@media (max-width: 560px) {
+  .login-shell {
+    padding-top: 30px;
+  }
+
+  .login-card {
+    padding: 22px 18px;
+    border-radius: 16px;
+  }
+
+  .login-name-row {
+    grid-template-columns: 1fr;
+  }
+}

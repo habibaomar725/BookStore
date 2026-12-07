@@ -16,6 +16,7 @@ The design uses the warm Cozy Corner palette from `preview.html`: cream and pape
 | `management.html` | Books and sales dashboard: revenue and stock stats, recent sales, order fulfillment, editable prices and stock, and a catalog snapshot merged from the `Books&sales` admin sheet. |
 | `dashboard.html` | Admin overview merged from `test.zip`: stock alert, headline figures, and recent orders. |
 | `orders-users.html` | Orders, customer accounts, and book ratings merged from `test.zip` into the shared layout. |
+| `login.html` | Demo sign-in page in the shared layout, with name and username fields and a friendly confirmation. |
 
 ## How to open it
 
@@ -28,10 +29,12 @@ The site uses plain HTML, CSS, and vanilla JavaScript. There is no build step, n
 - `book-data.js` holds the book and summary data.
 - `site.js` handles navigation, filtering, sorting, the cart, borrowing, orders, inventory, toasts, and the mobile menu.
 - `CSS/site.css` styles every page with the warm cream, terracotta, mustard, sage, and brown Cozy Corner theme, including the merged admin pages.
+- `CSS/login.css` adds the login card layout on top of the shared theme.
 - The cart and borrowed shelf are saved in `localStorage` under `bookFairCart` and `bookFairBorrowed`.
 - Orders are saved under `bookFairOrders`. Each checkout creates a real order, clears the cart, lowers stock, and opens `orders.html` with the new order number.
 - Price and stock edits are saved under `bookFairInventory`. Every title starts with 10 copies, and the catalog, summaries, and cart respect the managed price and stock.
 - Shipping is free at `$35`; otherwise it is `$4.99`. Borrowed books are due 14 days after borrowing.
+- Demo login details are saved under `bookFairAccount`; only the name and username are stored, never the password.
 
 ## Notes
 

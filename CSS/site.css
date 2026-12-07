@@ -3606,3 +3606,43 @@ h4 {
   background: #fbeee9;
   color: var(--burgundy-deep);
 }
+/* Collapse the main navigation before it wraps */
+@media (max-width: 860px) {
+  .nav-shell {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    left: 0;
+    z-index: 120;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--paper);
+    box-shadow: var(--shadow);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .site-nav a {
+    justify-content: flex-start;
+    border-radius: 10px;
+  }
+
+  .nav-shelf {
+    margin-left: 0;
+  }
+}

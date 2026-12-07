@@ -3,28 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Log int</title>
-    <link rel="stylesheet" href="CSS/login.css">
+    <meta name="description" content="Sign in to Book Fair to keep your shelf, orders, and borrowed books together.">
+    <title>Log in — Book Fair</title>
     <link rel="stylesheet" href="CSS/site.css">
+    <link rel="stylesheet" href="CSS/login.css">
 </head>
-<body>
+<body data-page="login">
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <header class="site-header">
         <div class="nav-shell">
             <a class="brand" href="index.html" aria-label="Book Fair home">
                 <span class="brand-mark" aria-hidden="true">BF</span>
                 <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
             </a>
-    
+
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-                <span aria-hidden="true">☰</span> Menu
+                <span class="nav-toggle-bars" aria-hidden="true"></span> Menu
             </button>
-    
+
             <nav class="site-nav" id="site-nav" aria-label="Main navigation">
                 <a href="index.html" data-nav="home">Home</a>
                 <a href="books.html" data-nav="books">Books</a>
                 <a href="summaries.html" data-nav="summaries">Summaries</a>
                 <a href="orders.html" data-nav="orders">Orders</a>
-                <a href="management.html" data-nav="management" aria-current="page">Manage</a>
+                <a href="dashboard.html" class="nav-admin" data-nav="management">Admin</a>
+                <a href="login.html" data-nav="login">Log in</a>
                 <a href="cart.html" class="nav-shelf" data-nav="cart">
                     My Shelf
                     <span class="count-pill" data-shelf-count>0</span>
@@ -32,29 +36,158 @@
             </nav>
         </div>
     </header>
-    <div class="login">
-    <h1>Log in to your account</h1>
-    <div class="logincontent">
-        <form action="" id="login">
-            <div class="inputGroup">
-             <label for="">First name:</label>
-             <input type="text" name="firstname" required>
+
+    <main id="main">
+        <div class="shell login-shell">
+            <section class="login-card" aria-labelledby="login-title">
+                <div class="login-copy">
+                    <p class="eyebrow">Your reading account</p>
+                    <h1 id="login-title">Welcome back to <em>Book Fair.</em></h1>
+                    <p>
+                        Sign in to keep your shelf, orders, and borrowed books together in
+                        one quiet place, ready for your next read.
+                    </p>
+                    <ul class="hero-points">
+                        <li>Orders saved on this device</li>
+                        <li>14-day borrowing view</li>
+                        <li>Seven shelves to wander</li>
+                    </ul>
+                </div>
+
+                <div class="login-panel">
+                    <form class="login-form" id="login-form" novalidate>
+                        <div class="login-success" id="login-success" role="status" hidden></div>
+
+                        <div class="login-name-row">
+                            <div class="field">
+                                <label for="first-name">First name</label>
+                                <input id="first-name" name="firstname" type="text" autocomplete="given-name" placeholder="Nada" required>
+                            </div>
+                            <div class="field">
+                                <label for="last-name">Last name</label>
+                                <input id="last-name" name="lastname" type="text" autocomplete="family-name" placeholder="Afify" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="username">Username</label>
+                            <input id="username" name="username" type="text" autocomplete="username" placeholder="reader" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="password">Password</label>
+                            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="8&ndash;16 characters" required minlength="8" maxlength="16">
+                        </div>
+
+                        <button class="btn btn-gold login-submit" type="submit">Sign in</button>
+                        <p class="login-note">
+                            This is a front-end demo: your name stays in this browser, and your
+                            password is never stored or sent.
+                        </p>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">BF</span>
+                        <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
+                    </a>
+                    <p>
+                        An editorial bookshop built for readers who like to wander between genres.
+                        Buy a copy, borrow a title, or start with a summary.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <a href="books.html">All books</a>
+                    <a href="summaries.html">Book summaries</a>
+                    <a href="cart.html">My shelf</a>
+                    <a href="orders.html">My orders</a>
+                    <a href="login.html">Log in</a>
+                    <a href="management.html">Manage books</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular shelves</h3>
+                    <a href="books.html?genre=fantasy">Fantasy</a>
+                    <a href="books.html?genre=romance">Romance</a>
+                    <a href="books.html?genre=crime">Crime</a>
+                    <a href="books.html?genre=selfImprovement">Self Improvement</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Admin</h3>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="management.html">Books &amp; sales</a>
+                    <a href="orders-users.html">Orders &amp; users</a>
+                </div>
             </div>
-            <div class="inputGroup">
-            <label for="">Last name:</label>
-            <input type="text" name="lastname" required>
+            <div class="footer-bottom">
+                <p>&copy; <span data-year>2026</span> Book Fair &mdash; Reading the world, one shelf at a time.</p>
+                <p>An independent bookshop for curious readers.</p>
+            </div>
         </div>
-        <div class="inputGroup">
-            <label for="">User Name:</label>
-            <input type="text" name="User_Name" id="Uname" required>
-        </div>
-        <div class="inputGroup">
-            <label for="">Password:</label>
-            <input type="password" name="password" id="checkPass" required minlength="8" maxlength="16">
-        </div>
-            <button type="submit">Confirm</button>
-        </form>
-    </div>
-    </div>
+    </footer>
+
+    <script src="book-data.js"></script>
+    <script src="site.js"></script>
+    <script>
+        (function () {
+            var form = document.getElementById("login-form");
+            var success = document.getElementById("login-success");
+            if (!form || !success) return;
+
+            var saved = null;
+            try {
+                saved = JSON.parse(window.localStorage.getItem("bookFairAccount") || "null");
+            } catch (error) {
+                saved = null;
+            }
+
+            if (saved) {
+                ["firstname", "lastname", "username"].forEach(function (name) {
+                    if (saved[name] && form.elements[name]) {
+                        form.elements[name].value = saved[name];
+                    }
+                });
+            }
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
+                }
+
+                var first = form.elements.firstname.value.trim();
+                var record = {
+                    firstname: first,
+                    lastname: form.elements.lastname.value.trim(),
+                    username: form.elements.username.value.trim()
+                };
+
+                try {
+                    window.localStorage.setItem("bookFairAccount", JSON.stringify(record));
+                } catch (error) {
+                    /* Storage can be unavailable in private mode; the demo still works. */
+                }
+
+                success.innerHTML = "";
+                var title = document.createElement("strong");
+                title.textContent = "Welcome, " + first + ".";
+                var copy = document.createElement("span");
+                copy.textContent = " You are signed in for this demo on this device.";
+                success.appendChild(title);
+                success.appendChild(copy);
+                success.hidden = false;
+                success.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            });
+        })();
+    </script>
 </body>
 </html>
