@@ -11,6 +11,10 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
+        <div class="topline">
+            <span>Independent bookshop</span>
+            <span>Free shipping over $35 &middot; 14-day loans</span>
+        </div>
         <div class="nav-shell">
             <a class="brand" href="index.html" aria-label="Book Fair home">
                 <span class="brand-mark" aria-hidden="true">BF</span>
@@ -26,7 +30,7 @@
                 <a href="books.html" data-nav="books">Books</a>
                 <a href="summaries.html" data-nav="summaries">Summaries</a>
                 <a href="orders.html" data-nav="orders" aria-current="page">Orders</a>
-                <a href="management.html" data-nav="management">Manage</a>
+                <a href="dashboard.html" class="nav-admin" data-nav="management">Admin</a>
                 <a href="cart.html" class="nav-shelf" data-nav="cart">
                     My Shelf
                     <span class="count-pill" data-shelf-count>0</span>
@@ -55,7 +59,7 @@
             <div class="orders-list" id="orders-list"></div>
 
             <div class="empty-state" id="orders-empty" hidden>
-                <div class="empty-state-mark" aria-hidden="true">◌</div>
+                <div class="empty-state-mark" aria-hidden="true">✓</div>
                 <h2>No orders yet.</h2>
                 <p>When you check out, your order will appear here with its number, items, and total.</p>
                 <a class="btn btn-gold" href="books.html">Find your first book</a>
@@ -91,10 +95,16 @@
                     <a href="books.html?genre=crime">Crime</a>
                     <a href="books.html?genre=selfImprovement">Self Improvement</a>
                 </div>
+                <div class="footer-col">
+                    <h3>Admin</h3>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="management.html">Books &amp; sales</a>
+                    <a href="orders-users.html">Orders &amp; users</a>
+                </div>
             </div>
             <div class="footer-bottom">
                 <p>© <span data-year>2026</span> Book Fair — Reading the world, one shelf at a time.</p>
-                <p>Built with HTML, CSS, and vanilla JavaScript.</p>
+                <p>An independent bookshop for curious readers.</p>
             </div>
         </div>
     </footer>

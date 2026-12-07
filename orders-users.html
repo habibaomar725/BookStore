@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track user orders, inspect customer accounts, and manage book ratings at Book Fair.">
+    <title>Orders, Customers & Ratings — Book Fair</title>
+    <link rel="stylesheet" href="CSS/site.css">
+</head>
+<body data-page="management">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="topline">
+            <span>Independent bookshop</span>
+            <span>Free shipping over $35 &middot; 14-day loans</span>
+        </div>
+        <div class="nav-shell">
+            <a class="brand" href="index.html" aria-label="Book Fair home">
+                <span class="brand-mark" aria-hidden="true">BF</span>
+                <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span aria-hidden="true">☰</span> Menu
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="index.html" data-nav="home" aria-current="page">Home</a>
+                <a href="books.html" data-nav="books">Books</a>
+                <a href="summaries.html" data-nav="summaries">Summaries</a>
+                <a href="orders.html" data-nav="orders">Orders</a>
+                <a href="dashboard.html" class="nav-admin" data-nav="management">Admin</a>
+                <a href="cart.html" class="nav-shelf" data-nav="cart">
+                    My Shelf
+                    <span class="count-pill" data-shelf-count>0</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="shell">
+            <section class="page-intro">
+                <p class="eyebrow">Store administration</p>
+                <h1>Orders, customers &amp; ratings</h1>
+                <p>Track user orders, inspect customer account and manage book ratings</p>
+            </section>
+            <nav class="admin-nav" aria-label="Admin sections">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="management.html">Books &amp; sales</a>
+                <a href="orders-users.html" class="is-active" aria-current="page">Orders &amp; users</a>
+            </nav>            <section class="dashboard" aria-labelledby="orders-users-heading">
+                <h2 id="orders-users-heading" class="sr-only">Orders, customers, and ratings</h2>
+
+                <div class="admin-panel panel">
+                    <div class="panel-head">
+                        <div>
+                            <h2>Recent orders</h2>
+                            <p>A short list of the orders moving through the shop.</p>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="sales-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Order id</th>
+                                    <th scope="col">Customer</th>
+                                    <th scope="col">Status</th>
+                                    <th scope="col">Total</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="order-ref">#buk-173</td>
+                                    <td>Clara Vance</td>
+                                    <td><span class="status-pill status-pending">In process</span></td>
+                                    <td class="order-total">$30.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">#buk-612</td>
+                                    <td>Elana Lucas</td>
+                                    <td><span class="status-pill status-fulfilled">Delivered</span></td>
+                                    <td class="order-total">$42.00</td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">#buk-246</td>
+                                    <td>Sarah Clark</td>
+                                    <td><span class="status-pill status-rejected">Rejected</span></td>
+                                    <td class="order-total">$35.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="admin-panel panel">
+                    <div class="panel-head">
+                        <div>
+                            <h2>Customer accounts</h2>
+                            <p>Profiles and account standing for registered readers.</p>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="sales-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Customer ID</th>
+                                    <th scope="col">Name</th>
+                                    <th scope="col">Email</th>
+                                    <th scope="col">Orders</th>
+                                    <th scope="col">Account status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="order-ref">#USR-101</td>
+                                    <td>Clara Vance</td>
+                                    <td>clara.vance@example.com</td>
+                                    <td>4</td>
+                                    <td><span class="status-pill status-fulfilled">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">#USR-102</td>
+                                    <td>Julian Mercer</td>
+                                    <td>julian.m@example.com</td>
+                                    <td>2</td>
+                                    <td><span class="status-pill status-fulfilled">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">#USR-103</td>
+                                    <td>Elena Rostova</td>
+                                    <td>elena.r@example.com</td>
+                                    <td>1</td>
+                                    <td><span class="status-pill status-fulfilled">Active</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="admin-panel panel">
+                    <div class="panel-head">
+                        <div>
+                            <h2>Book ratings</h2>
+                            <p>Recent reader reviews and the scores they left.</p>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table class="sales-table ratings-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Book title</th>
+                                    <th scope="col">Customer</th>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Rating</th>
+                                    <th scope="col">Review</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="order-ref">The Silent Library</td>
+                                    <td>Clara Vance</td>
+                                    <td>Dec 2, 2026</td>
+                                    <td><span class="rating-stars" aria-hidden="true">★★★★★</span> 5 / 5</td>
+                                    <td>Great condition and fast shipping.</td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">Shadows of Giza</td>
+                                    <td>Julian Mercer</td>
+                                    <td>Nov 30, 2026</td>
+                                    <td><span class="rating-stars" aria-hidden="true">★★★★</span> 4 / 5</td>
+                                    <td>Loved the storyline and cover art.</td>
+                                </tr>
+                                <tr>
+                                    <td class="order-ref">Autumn Ink</td>
+                                    <td>Elena Rostova</td>
+                                    <td>Nov 29, 2026</td>
+                                    <td><span class="rating-stars" aria-hidden="true">★★★★★</span> 5 / 5</td>
+                                    <td>Arrived well-packaged.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html">
+                        <span class="brand-mark" aria-hidden="true">BF</span>
+                        <span class="brand-text">Book Fair<small>Read. Borrow. Repeat.</small></span>
+                    </a>
+                    <p>
+                        An editorial bookshop built for readers who like to wander between genres.
+                        Buy a copy, borrow a title, or start with a summary.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <a href="books.html">All books</a>
+                    <a href="summaries.html">Book summaries</a>
+                    <a href="cart.html">My shelf</a>
+                    <a href="orders.html">My orders</a>
+                    <a href="management.html">Manage books</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular shelves</h3>
+                    <a href="books.html?genre=fantasy">Fantasy</a>
+                    <a href="books.html?genre=romance">Romance</a>
+                    <a href="books.html?genre=crime">Crime</a>
+                    <a href="books.html?genre=selfImprovement">Self Improvement</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Admin</h3>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="management.html">Books &amp; sales</a>
+                    <a href="orders-users.html">Orders &amp; users</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span data-year>2026</span> Book Fair — Reading the world, one shelf at a time.</p>
+                <p>An independent bookshop for curious readers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="book-data.js"></script>
+    <script src="site.js"></script>
+</body>
+</html>

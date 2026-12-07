@@ -1,6 +1,8 @@
 # Book Fair
 
-One merged website built from the original **Book Store** pages. Every page now shares the same layout, the same palette, and a single stylesheet, `CSS/site.css`.
+An independent bookshop website built with plain HTML, CSS, and vanilla JavaScript. Every page shares the same header, footer, and stylesheet, `CSS/site.css`.
+
+The design uses a calm, light palette: burgundy and deep ink on warm off-white, with soft accents and simple borders.
 
 ## Pages
 
@@ -12,8 +14,8 @@ One merged website built from the original **Book Store** pages. Every page now 
 | `cart.html` | Shopping cart and borrowed shelf, with quantities, totals, shipping progress, and a 14-day loan view. |
 | `orders.html` | Order history with order numbers, items, totals, status, reorder buttons, and a confirmation banner after checkout. |
 | `management.html` | Books and sales dashboard: revenue and stock stats, recent sales, order fulfillment, and editable prices and stock. |
-
-The original genre pages (`fantasy.html`, `romance.html`, `crime.html`, `selfImprovement.html`, `philosophy.html`, `history.html`, `programming.html`), the original catalog and summary pages, and the original CSS files are left untouched as source material.
+| `dashboard.html` | Admin overview merged from `test.zip`: stock alert, headline figures, and recent orders. |
+| `orders-users.html` | Orders, customer accounts, and book ratings merged from `test.zip` into the shared layout. |
 
 ## How to open it
 
@@ -23,9 +25,9 @@ The site uses plain HTML, CSS, and vanilla JavaScript. There is no build step, n
 
 ## How it works
 
-- `book-data.js` holds the book and summary data extracted from the original pages.
+- `book-data.js` holds the book and summary data.
 - `site.js` handles navigation, filtering, sorting, the cart, borrowing, orders, inventory, toasts, and the mobile menu.
-- `CSS/site.css` styles every page with a warm paper theme.
+- `CSS/site.css` styles every page with the light burgundy and deep ink theme, including the merged admin pages.
 - The cart and borrowed shelf are saved in `localStorage` under `bookFairCart` and `bookFairBorrowed`.
 - Orders are saved under `bookFairOrders`. Each checkout creates a real order, clears the cart, lowers stock, and opens `orders.html` with the new order number.
 - Price and stock edits are saved under `bookFairInventory`. Every title starts with 10 copies, and the catalog, summaries, and cart respect the managed price and stock.
@@ -35,5 +37,4 @@ The site uses plain HTML, CSS, and vanilla JavaScript. There is no build step, n
 
 - Checkout is a front-end demo: no payment details are collected and nothing is sent to a server, but the order is saved in the browser and can be managed on `management.html`.
 - The newsletter form is a front-end demo.
-- All cover images and genre videos come from the original `pics` folder.
-- Book titles, prices, summaries, and images are reused from the supplied pages.
+- All cover images and genre videos live in the `pics` folder.
